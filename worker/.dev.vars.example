@@ -1,0 +1,23 @@
+# Worker secrets. In production, set each one with:  npx wrangler secret put <NAME>
+# (For local testing you can copy this file to .dev.vars, which is also never uploaded to GitHub)
+
+# ---------- Required ----------
+# Claude API key, from console.anthropic.com > API Keys
+ANTHROPIC_API_KEY=
+# Yemot HaMashiach username = the system (line) number, digits only
+YEMOT_USERNAME=
+# Yemot HaMashiach system password (used to download recordings from the line)
+YEMOT_PASSWORD=
+# Secret shared with the extension: a long random string. The same value goes in ext.ini as api_add_0=secret=...
+YEMOT_SECRET=
+# Phone numbers allowed to use the line, separated by commas, for example 05XXXXXXXX,05XXXXXXXX
+# Any other number hears "not authorized" and is disconnected, without contacting Claude
+ALLOWED_PHONE=
+
+# ---------- Optional ----------
+# Password for the /api/... admin addresses (chat list, import, delete, upload recordings to the line). Empty = disabled
+VIEWER_PASSWORD=
+# Gemini key (aistudio.google.com): backup transcription, and generating menu recordings at /admin-tts
+GEMINI_API_KEY=
+# Key for /admin-tts (a random string). Empty = disabled
+TTS_KEY=

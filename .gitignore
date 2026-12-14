@@ -1,0 +1,7 @@
+# Real settings and secrets
+wrangler.toml
+.dev.vars
+.env
+ext.ini
+node_modules/
+.wrangler/

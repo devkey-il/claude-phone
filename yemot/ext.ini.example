@@ -1,0 +1,12 @@
+; Settings for the Yemot HaMashiach extension that runs Claude Phone.
+; Upload this file to the extension folder (or to the system root, if Claude is the first thing callers hear),
+; or enter the same values in the Yemot HaMashiach admin interface under the extension settings.
+
+; Extension type: API. Every key press and recording is sent to the address below, and the reply decides what the caller hears
+type=api
+; Cloudflare Worker address, ending with /yemot
+api_link=https://<worker-name>.<subdomain>.workers.dev/yemot
+; Also report when the call is hung up (the system finishes handling the call)
+api_hangup_send=yes
+; Fixed parameter sent with every request: the shared secret. Same value as YEMOT_SECRET in the Worker
+api_add_0=secret=

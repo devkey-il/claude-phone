@@ -1,0 +1,28 @@
+# Copy to wrangler.toml and fill in. wrangler.toml is never uploaded to GitHub (it is listed in .gitignore).
+
+# Worker name. Its address will be https://<name>.<your-subdomain>.workers.dev
+name = ""
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+# Cloudflare account ID (Dashboard > Workers & Pages > Account ID)
+account_id = ""
+workers_dev = true
+
+# Storage for chats and phone call state.
+# Create it with: npx wrangler kv namespace create KV  and copy the id here
+[[kv_namespaces]]
+binding = "KV"
+id = ""
+
+# Workers AI, used to transcribe recordings (Whisper). Free up to the daily allowance
+[ai]
+binding = "AI"
+
+# Non-secret settings (optional; these are the defaults)
+[vars]
+# Claude model
+CLAUDE_MODEL = "claude-sonnet-5-5"
+# Maximum answer length in tokens (directly affects cost and reading time)
+MAX_ANSWER_TOKENS = "500"
+# Gemini model for backup transcription (only if Whisper fails and GEMINI_API_KEY is set)
+GEMINI_TRANSCRIBE_MODEL = "gemini-3.1-flash-lite"

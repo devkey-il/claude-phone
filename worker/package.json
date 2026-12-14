@@ -1,0 +1,9 @@
+{
+  "name": "claude-phone",
+  "version": "1.0.0",
+  "description": "Talk to Claude from any regular phone through a Yemot HaMashiach IVR line. Runs on Cloudflare Workers.",
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy", "tail": "wrangler tail" },
+  "devDependencies": { "wrangler": "^4" },
+  "license": "MIT"
+}
